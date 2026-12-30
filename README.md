@@ -1,79 +1,63 @@
 [![Krish Harsola · Open the Cars tuners scene on YouTube](assets/krish/drive60.webp)](https://www.youtube.com/watch?v=tNhRgFcdwo4)
 
-**Hey, I'm Krish.** I study computer science at VIT Pune and build AI agents.
-
-I build **guardrails for AI agents**. What drives me is catching problems before an agent takes action or hands someone a file.
+**Hey, I'm Krish.** I study computer science at VIT Pune and build AI agents. What drives me is keeping AI in check. I work on guardrails that catch mistakes before an agent takes action or shares a file.
 
 I'm a little too into football. I built a 3D version of Old Trafford so you can check the view from your seat before kickoff.
 
-<a href="https://www.linkedin.com/in/krish-harsola-780408332/"><img width="24%" src="assets/krish/nav0.svg" alt="LinkedIn"></a> <a href="https://leetcode.com/u/GWa3yPqZ0S/"><img width="24%" src="assets/krish/nav1.svg" alt="LeetCode"></a> <a href="https://github.com/Kristiano717?tab=repositories"><img width="24%" src="assets/krish/nav2.svg" alt="Repositories"></a> <a href="#contributions-on-the-pitch"><img width="24%" src="assets/krish/nav3.svg" alt="The pitch"></a>
+[LinkedIn](https://www.linkedin.com/in/krish-harsola-780408332/) · [LeetCode](https://leetcode.com/u/GWa3yPqZ0S/) · [Repositories](https://github.com/Kristiano717?tab=repositories) · [Contributions](#contributions-on-the-pitch)
 
-### Starting lineup
-
-Open a card, pick an option, and see what happens. These mini scenarios are based on my private projects.
+### Selected projects
 
 <details name="lineup">
-<summary><img src="assets/krish/SecureLayer.svg" width="94%" align="middle" alt="SecureLayer"></summary>
+<summary><strong>SecureLayer</strong> · PDF safety checks for AI agents</summary>
 
-![AI-generated PDF → Remove attachments → Verify rebuilt PDF](assets/krish/SecureLayer-flow.svg)
+A PDF can carry files you won't see on the page. SecureLayer removes embedded attachments, verifies the rebuilt PDF and measures how long the check takes.
 
-**Checking AI-generated PDFs before download**
-
-A PDF can contain other files that never appear on the page. SecureLayer detects and removes embedded attachments, then checks the rebuilt PDF before releasing it for download. It also measures how much time the check adds.
-
-**An AI report looks fine, but it contains a hidden attachment. Release it?**
+**A report looks fine, but it contains an unexpected attachment. What would you do?**
 
 <details name="choice0">
 <summary>Send the original</summary>
 
-The recipient also gets the hidden file. A page preview alone won’t reveal it.
+The recipient gets the hidden file too. Previewing the pages alone won't reveal it.
 
 </details>
 
 <details name="choice0">
 <summary>Remove the attachment and verify</summary>
 
-That’s the SecureLayer approach. If the rebuilt file fails verification, hold the download.
+SecureLayer checks the rebuilt PDF before download. If verification fails, it holds the file back.
 
 </details>
 
 </details>
 
 <details name="lineup">
-<summary><img src="assets/krish/OldTraffordMatchview.svg" width="94%" align="middle" alt="Old Trafford Matchview"></summary>
+<summary><strong>Old Trafford Matchview</strong> · 3D seat previews</summary>
 
-**A seat preview before kickoff**
+Explore the stadium in WebGL, choose a seat and walk through a simulated ticket booking.
 
-![Illustrated seat sightline](assets/krish/pitch.svg)
-
-What does the pitch look like from your seat? Explore Old Trafford in 3D, choose a seat, and walk through a simulated ticket booking. The WebGL demo also lets you experience the stadium on matchday.
-
-**It’s matchday. Where are you sitting?**
+**Where would you sit on matchday?**
 
 <details name="choice1">
 <summary>Behind the goal</summary>
 
-You’re close to the action in the box. A save at your end is unforgettable, but the far goal feels a long way off.
+You're close enough to see the keeper set up for a penalty. At the other end, good luck telling which corner the ball went in.
 
 </details>
 
 <details name="choice1">
 <summary>High on the halfway line</summary>
 
-You can follow both teams shifting across the pitch. Watch the fullback on the far side start a run before the pass.
+You can see both teams shift across the pitch. Watch the fullback on the far side start a run before the pass.
 
 </details>
 
 </details>
 
 <details name="lineup">
-<summary><img src="assets/krish/CredForge.svg" width="94%" align="middle" alt="CredForge"></summary>
+<summary><strong>CredForge</strong> · Sign-in security for a mock bank</summary>
 
-![Mock bank → Test sign-in → Review weak controls](assets/krish/CredForge-flow.svg)
-
-**A banking app built for security testing**
-
-I built a mock banking app in Flask for an ethical hacking course at VIT Pune. CredForge uses deliberately weak sign-in controls to study how authentication failures can put accounts at risk in a controlled lab.
+I built this Flask app for an ethical hacking course at VIT Pune. It lets me study how weak sign-in controls put accounts at risk in a controlled lab.
 
 **A customer signs in from a new device. What should the bank do?**
 
