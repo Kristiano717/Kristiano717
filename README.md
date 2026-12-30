@@ -1,4 +1,6 @@
-[![Krish Harsola · Open the Cars tuners scene on YouTube](assets/krish/center.webp)](https://www.youtube.com/watch?v=tNhRgFcdwo4)
+[![Krish Harsola · Open the Cars tuners scene on YouTube](assets/krish/lineup.webp)](https://www.youtube.com/watch?v=tNhRgFcdwo4)
+
+[Download the 60 fps version](https://raw.githubusercontent.com/Kristiano717/Kristiano717/main/assets/krish/drive-60.mp4) · [Original clip](https://www.youtube.com/watch?v=tNhRgFcdwo4)
 
 **Hey, I'm Krish.** I study computer science at VIT Pune and build AI agents.
 
