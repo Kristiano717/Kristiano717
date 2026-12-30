@@ -1,6 +1,8 @@
-![Krish | Computer science at VIT Pune](assets/krish/wizard.png)
+![Wizard casting a play across a network of agents](assets/krish/play.svg)
 
-I'm Krish, a computer science student at VIT Pune. My three interests are **cybersecurity**, **sports**, and **AI agents**.
+**Hey, I'm Krish.** I study computer science at VIT Pune, build AI agents, and take football a little too seriously.
+
+What drives me is keeping AI in check. I build guardrails that catch problems before an agent takes action or hands someone a file.
 
 [LinkedIn](https://www.linkedin.com/in/krish-harsola-780408332/) · [LeetCode](https://leetcode.com/u/GWa3yPqZ0S/) · [Public repositories](https://github.com/Kristiano717?tab=repositories)
 
@@ -10,6 +12,8 @@ Select a project to see how it works. The source code stays private.
 
 <details name="lineup">
 <summary><img src="assets/krish/SecureLayer.svg" width="94%" align="middle" alt="SecureLayer"></summary>
+
+![AI-generated PDF → Remove attachments → Verify rebuilt PDF](assets/krish/SecureLayer-flow.svg)
 
 **Checking AI-generated PDFs before download**
 
@@ -22,12 +26,16 @@ A PDF can contain other files that never appear on the page. SecureLayer detects
 
 **A seat preview before kickoff**
 
+![Illustrated seat sightline](assets/krish/pitch.svg)
+
 What does the pitch look like from your seat? Explore Old Trafford in 3D, choose a seat, and walk through a simulated ticket booking. The WebGL demo also lets you experience the stadium on matchday.
 
 </details>
 
 <details name="lineup">
 <summary><img src="assets/krish/CredForge.svg" width="94%" align="middle" alt="CredForge"></summary>
+
+![Mock bank → Test sign-in → Review weak controls](assets/krish/CredForge-flow.svg)
 
 **A banking app built for security testing**
 

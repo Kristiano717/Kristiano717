@@ -71,5 +71,29 @@ o.append(f'''<g id="ship"><g transform="translate({GX},{SHIP_Y})">
 </g></g>''')
 o.append('</svg>')
 os.makedirs("dist", exist_ok=True)
+pitch = ['<svg xmlns="http://www.w3.org/2000/svg" width="920" height="174" viewBox="0 0 920 174"><rect width="920" height="174" rx="14" fill="#10191a"/>']
+for col, days in enumerate(lv):
+    for day, level in enumerate(days):
+        color = ["#1b302d","#28594a","#348464","#55b787","#a3ecc1"][level]
+        pitch.append(f'<rect x="{30+col*860/COLS:.2f}" y="{20+day*19}" width="14" height="16" rx="3" fill="{color}"/>')
+pitch.append("""<style>
+@media(prefers-reduced-motion:no-preference){
+#runner{animation:run 12s linear infinite}
+#ball{animation:tap .52s ease-in-out infinite alternate}
+.boot{animation:step .26s ease-in-out infinite alternate}
+}
+@keyframes run{0%{transform:translate(30px,90px)}25%{transform:translate(235px,48px)}56%{transform:translate(495px,121px)}92%,100%{transform:translate(845px,90px)}}
+@keyframes tap{to{transform:translate(10px,-4px)}}
+@keyframes step{to{transform:translate(0,9px)}}
+</style>
+<path fill="none" stroke="#fff" opacity=".48" stroke-width="2" d="M22 13H898V161H22Z M460 13V161M22 44H92V130H22M898 44H828V130H898"/>
+<circle cx="460" cy="87" r="36" fill="none" stroke="white" opacity=".48"/>
+<g id="runner" transform="translate(460 87)">
+<g fill="#fff"><rect x="-6" y="4" width="18" height="6" rx="3"/><rect class="boot" x="-6" y="-12" width="18" height="6" rx="3"/></g>
+<rect x="-12" y="-16" width="19" height="32" rx="7" fill="#ce1837" stroke="white" stroke-width="2"/>
+<circle cx="2" r="8" fill="#281619" stroke="#f8b688" stroke-width="2"/>
+<g id="ball"><circle cx="23" cy="3" r="8" fill="white"/><path d="M20 2L23 -1L27 2L25 6H21Z" fill="#171717"/></g></g></svg>""")
+with open("dist/football.svg", "w") as out:
+    out.write("".join(pitch))
 open("dist/space-strafe.svg", "w").write("\n".join(o))
 print(f"wrote dist/space-strafe.svg ({COLS} weeks)")
