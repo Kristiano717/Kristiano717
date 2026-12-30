@@ -9,7 +9,7 @@ I'm a little too into football. I built a 3D version of Old Trafford so you can 
 ### Selected projects
 
 <details name="lineup">
-<summary><picture><source media="(max-width: 640px)" srcset="assets/projects/securelayer-mobile.png"><img src="assets/projects/securelayer.png" width="94%" align="middle" alt="SecureLayer — Safety checks for AI-generated PDFs"></picture></summary>
+<summary><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/projects/securelayer-mobile.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/securelayer.png"><source media="(max-width: 640px)" srcset="assets/projects/securelayer-mobile.svg"><img src="assets/projects/securelayer.svg" width="94%" align="middle" alt="SecureLayer — Safety checks for AI-generated PDFs"></picture></summary>
 
 A PDF can carry files you won't see on the page. SecureLayer removes embedded attachments, verifies the rebuilt PDF and measures how long the check takes.
 
@@ -32,7 +32,7 @@ SecureLayer checks the rebuilt PDF before download. If verification fails, it ho
 </details>
 
 <details name="lineup">
-<summary><picture><source media="(max-width: 640px)" srcset="assets/projects/matchview-mobile.png"><img src="assets/projects/matchview.png" width="94%" align="middle" alt="Old Trafford Matchview — A 3D view from your seat"></picture></summary>
+<summary><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/projects/matchview-mobile.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/matchview.png"><source media="(max-width: 640px)" srcset="assets/projects/matchview-mobile.svg"><img src="assets/projects/matchview.svg" width="94%" align="middle" alt="Old Trafford Matchview — A 3D view from your seat"></picture></summary>
 
 Explore the stadium in WebGL, choose a seat and walk through a simulated ticket booking.
 
@@ -55,7 +55,7 @@ You can see both teams shift across the pitch. Watch the fullback on the far sid
 </details>
 
 <details name="lineup">
-<summary><picture><source media="(max-width: 640px)" srcset="assets/projects/credforge-mobile.png"><img src="assets/projects/credforge.png" width="94%" align="middle" alt="CredForge — Sign-in security for a mock bank"></picture></summary>
+<summary><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/projects/credforge-mobile.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/credforge.png"><source media="(max-width: 640px)" srcset="assets/projects/credforge-mobile.svg"><img src="assets/projects/credforge.svg" width="94%" align="middle" alt="CredForge — Sign-in security for a mock bank"></picture></summary>
 
 I built this Flask app for an ethical hacking course at VIT Pune. It lets me study how weak sign-in controls put accounts at risk in a controlled lab.
 
