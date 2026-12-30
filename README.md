@@ -1,4 +1,4 @@
-![Black sports car beside golden reeds](assets/krish/grand-tour.svg)
+[![Night drive · Open the Cars tuners scene on YouTube](assets/krish/night.gif)](https://www.youtube.com/watch?v=tNhRgFcdwo4)
 
 **Hey, I'm Krish.** I study computer science at VIT Pune and build AI agents.
 
