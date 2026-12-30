@@ -1,6 +1,6 @@
 ![Krish | Computer science at VIT Pune](assets/krish/hero.svg)
 
-I study computer science at VIT Pune.
+I'm Krish, a computer science student at VIT Pune. My three interests are **cybersecurity**, **sports**, and **AI agents**.
 
 [LinkedIn](https://www.linkedin.com/in/krish-harsola-780408332/) · [LeetCode](https://leetcode.com/u/GWa3yPqZ0S/) · [Public repositories](https://github.com/Kristiano717?tab=repositories)
 

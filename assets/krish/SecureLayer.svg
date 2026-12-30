@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="132" viewBox="0 0 920 132">
 <rect width="920" height="132" rx="16" fill="#151519"/>
-<path fill="#c41632" d="M0 0H125L82 132H0Z"/><text x="17" y="84" font-family="Arial,sans-serif" font-style="italic" font-size="54" font-weight="bold" fill="white">01</text><g transform="translate(754 66)" stroke="#ffce63" fill="none">
-<path opacity=".22" stroke-width="2" d="M-140 -66V66M-140 -60H-65V60H-140M-65 -35Q-24 0 -65 35M105 -66V66"/><circle r="29" stroke-width="3"/><circle r="5" fill="#ffce63"/></g>
+<path fill="#c41632" d="M0 0H125L82 132H0Z"/><text x="17" y="84" font-family="Arial,sans-serif" font-style="italic" font-size="54" font-weight="bold" fill="white">01</text><g transform="translate(754 66)" stroke="#54ffe1" fill="none">
+<path opacity=".22" stroke-width="2" d="M-140 -66V66M-140 -60H-65V60H-140M-65 -35Q-24 0 -65 35M105 -66V66"/><circle r="29" stroke-width="3"/><circle r="5" fill="#54ffe1"/></g>
 <text x="139" y="79" font-family="Arial,sans-serif" font-size="37" font-weight="bold" fill="#f4f8ff">SecureLayer</text>
 </svg>
