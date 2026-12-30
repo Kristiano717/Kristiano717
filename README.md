@@ -1,4 +1,4 @@
-[![Night drive · Open the Cars tuners scene on YouTube](assets/krish/intro.webp)](https://www.youtube.com/watch?v=tNhRgFcdwo4)
+[![Krish Harsola · Open the Cars tuners scene on YouTube](assets/krish/harsola.webp)](https://www.youtube.com/watch?v=tNhRgFcdwo4)
 
 **Hey, I'm Krish.** I study computer science at VIT Pune and build AI agents.
 
