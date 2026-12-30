@@ -11,6 +11,10 @@ I'm a little too into football. I built a 3D version of Old Trafford so you can 
 <details name="lineup">
 <summary><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/projects/securelayer-mobile.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/securelayer.png"><source media="(max-width: 640px)" srcset="assets/projects/securelayer-mobile.svg"><img src="assets/projects/securelayer.svg" width="94%" align="middle" alt="SecureLayer — Safety checks for AI-generated PDFs"></picture></summary>
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/securelayer-still.webp"><img width="100%" src="assets/demos/securelayer.webp" alt="SecureLayer removes an inline test marker and verifies the rebuilt PDF in offline mode using the TF-IDF baseline."></picture>
+
+*SecureLayer removes an inline test marker and verifies the rebuilt PDF in offline mode using the TF-IDF baseline.*
+
 A PDF can carry files you won't see on the page. SecureLayer removes embedded attachments, verifies the rebuilt PDF and measures how long the check takes.
 
 **A report looks fine, but it contains an unexpected attachment. What would you do?**
@@ -34,6 +38,10 @@ SecureLayer checks the rebuilt PDF before download. If verification fails, it ho
 <details name="lineup">
 <summary><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/projects/matchview-mobile.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/matchview.png"><source media="(max-width: 640px)" srcset="assets/projects/matchview-mobile.svg"><img src="assets/projects/matchview.svg" width="94%" align="middle" alt="Old Trafford Matchview — A 3D view from your seat"></picture></summary>
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/matchview-still.webp"><img width="100%" src="assets/demos/matchview.webp" alt="Seatline takes you from the stadium map to the view from a seat at Old Trafford."></picture>
+
+*Seatline takes you from the stadium map to the view from a seat at Old Trafford.*
+
 Explore the stadium in WebGL, choose a seat and walk through a simulated ticket booking.
 
 **Where would you sit on matchday?**
@@ -56,6 +64,10 @@ You can see both teams shift across the pitch. Watch the fullback on the far sid
 
 <details name="lineup">
 <summary><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/projects/credforge-mobile.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/credforge.png"><source media="(max-width: 640px)" srcset="assets/projects/credforge-mobile.svg"><img src="assets/projects/credforge.svg" width="94%" align="middle" alt="CredForge — Sign-in security for a mock bank"></picture></summary>
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/credforge-still.webp"><img width="100%" src="assets/demos/credforge.webp" alt="CoinForge, the mock exchange in CredForge, shows simulated wallet balances and prices. This frontend demo runs without the banking backend."></picture>
+
+*CoinForge, the mock exchange in CredForge, shows simulated wallet balances and prices. This frontend demo runs without the banking backend.*
 
 I built this Flask app for an ethical hacking course at VIT Pune. It lets me study how weak sign-in controls put accounts at risk in a controlled lab.
 
