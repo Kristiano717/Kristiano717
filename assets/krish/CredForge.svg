@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="132" viewBox="0 0 920 132">
-<rect width="920" height="132" rx="16" fill="#141719"/>
-<path fill="#956335" d="M0 0H125L82 132H0Z"/><text x="17" y="84" font-family="Arial,sans-serif" font-style="italic" font-size="54" font-weight="bold" fill="white">03</text><g transform="translate(754 66)" stroke="#b9cedb" fill="none">
-<g stroke-width="3"><path d="M-49 -16L0 -42L49 -16Z M-46 33H46M-52 41H52"/><path stroke="#e3b376" d="M-34 -7V25M-12 -7V25M12 -7V25M34 -7V25"/></g></g>
-<text x="139" y="79" font-family="Arial,sans-serif" font-size="37" font-weight="bold" fill="#f6efde">CredForge</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="126" viewBox="0 0 920 126">
+<defs><linearGradient id="bg"><stop stop-color="#101828"/><stop offset="1" stop-color="#0a0e1b"/></linearGradient><radialGradient id="lit"><stop stop-color="#bd9aff" stop-opacity=".21"/><stop offset="1" stop-color="#bd9aff" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="918" height="124" rx="18" fill="url(#bg)" stroke="#bd9aff" stroke-opacity=".38"/>
+<ellipse cx="721" cy="63" rx="172" ry="62" fill="url(#lit)"/>
+<g fill="#bd9aff" font-family="Arial,sans-serif"><text x="24" y="81" font-size="48" font-weight="900" font-style="italic">03</text>
+<text x="115" y="47" font-size="18" font-weight="bold" letter-spacing="3">BANKING SECURITY</text><text x="113" y="92" fill="#f2f7ff" font-weight="bold" font-size="39">CredForge</text></g>
+<g stroke="#bd9aff" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M94 32V94" opacity=".3"/><path transform="translate(726 63)" d="M-42 -15L0 -38L42 -15Z M-40 28H40M-46 37H46M-30 -5V19M-10 -5V19M10 -5V19M30 -5V19"/><circle cx="862" cy="63" r="23" opacity=".45"/><path d="M852 60L862 69L872 60"/></g></svg>

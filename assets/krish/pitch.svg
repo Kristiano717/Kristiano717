@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="260" viewBox="0 0 920 260">
-<rect width="920" height="260" rx="14" fill="#17191a"/>
+<rect width="920" height="260" rx="14" fill="#0d1424"/>
 <g transform="translate(245 130) skewX(-14)" fill="none">
-<rect x="-180" y="-100" width="360" height="200" rx="42" stroke="#b07d49" stroke-width="36" stroke-dasharray="28 4"/>
-<rect x="-126" y="-69" width="252" height="138" fill="#354b52" stroke="#fff"/>
+<rect x="-180" y="-100" width="360" height="200" rx="42" stroke="#287a68" stroke-width="36" stroke-dasharray="28 4"/>
+<rect x="-126" y="-69" width="252" height="138" fill="#0d563c" stroke="#fff"/>
 <path d="M0 -69V69M-126 -36H-90V36H-126M126 -36H90V36H126" stroke="white"/>
-<circle r="22" stroke="white"/><path d="M157 5L-90 -69V69Z" fill="#ffd686" opacity=".32"/><circle cx="157" cy="5" r="8" fill="#ffd686"/></g>
+<circle r="22" stroke="white"/><path d="M157 5L-90 -69V69Z" fill="#56f4ae" opacity=".32"/><circle cx="157" cy="5" r="8" fill="#56f4ae"/></g>
 <g font-family="sans-serif" fill="#fff0df"><text x="502" y="92" font-size="30" font-weight="bold">Old Trafford</text><text x="502" y="139" font-size="22">Choose a seat</text><text x="502" y="175" font-size="22">Preview the sightline</text><text x="502" y="211" font-size="22">Simulate a booking</text></g></svg>
