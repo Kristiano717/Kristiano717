@@ -1,4 +1,4 @@
-![Krish | Computer science at VIT Pune](assets/krish/hero.svg)
+![Krish | Computer science at VIT Pune](assets/krish/wizard.png)
 
 I'm Krish, a computer science student at VIT Pune. My three interests are **cybersecurity**, **sports**, and **AI agents**.
 
