@@ -46,3 +46,7 @@ I built a mock banking app in Flask for an ethical hacking course at VIT Pune. C
 ### More projects
 
 [MetroMitra](https://github.com/Kristiano717/PuneMetro-MetroMitra) · [SmartRoute](https://github.com/Kristiano717/SmartDeli_System) · [Mini Floating Calendar](https://github.com/Kristiano717/MiniFloatingCalendar)
+
+### Contributions on the pitch
+
+![A footballer dribbling across my GitHub contributions](https://raw.githubusercontent.com/Kristiano717/Kristiano717/output/football.svg)
