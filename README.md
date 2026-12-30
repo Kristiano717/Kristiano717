@@ -1,8 +1,10 @@
-![Wizard casting a play across a network of agents](assets/krish/play.svg)
+![Black sports car beside golden reeds](assets/krish/grand-tour.svg)
 
-**Hey, I'm Krish.** I study computer science at VIT Pune, build AI agents, and take football a little too seriously.
+**Hey, I'm Krish.** I study computer science at VIT Pune and build AI agents.
 
 What drives me is keeping AI in check. I build guardrails that catch problems before an agent takes action or hands someone a file.
+
+I'm a little too into football. I built a 3D version of Old Trafford so you can check the view from your seat before kickoff.
 
 [LinkedIn](https://www.linkedin.com/in/krish-harsola-780408332/) · [LeetCode](https://leetcode.com/u/GWa3yPqZ0S/) · [Public repositories](https://github.com/Kristiano717?tab=repositories)
 
